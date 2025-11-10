@@ -1,0 +1,6 @@
+@TesteMongo_HostAddress = http://localhost:5185
+
+GET {{TesteMongo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

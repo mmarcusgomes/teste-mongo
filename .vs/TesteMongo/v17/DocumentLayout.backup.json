@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marcus\\Desktop\\TesteMongo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2822FCEC-8658-4D45-9DB2-FB5F245B2A1D}|TesteMongo.csproj|c:\\users\\marcus\\desktop\\testemongo\\controllers\\testecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2822FCEC-8658-4D45-9DB2-FB5F245B2A1D}|TesteMongo.csproj|solutionrelative:controllers\\testecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2822FCEC-8658-4D45-9DB2-FB5F245B2A1D}|TesteMongo.csproj|c:\\users\\marcus\\desktop\\testemongo\\entidadeteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2822FCEC-8658-4D45-9DB2-FB5F245B2A1D}|TesteMongo.csproj|solutionrelative:entidadeteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TesteController.cs",
+              "DocumentMoniker": "C:\\Users\\Marcus\\Desktop\\TesteMongo\\Controllers\\TesteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TesteController.cs",
+              "ToolTip": "C:\\Users\\Marcus\\Desktop\\TesteMongo\\Controllers\\TesteController.cs",
+              "RelativeToolTip": "Controllers\\TesteController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAASwCsAAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T21:44:18.754Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EntidadeTeste.cs",
+              "DocumentMoniker": "C:\\Users\\Marcus\\Desktop\\TesteMongo\\EntidadeTeste.cs",
+              "RelativeDocumentMoniker": "EntidadeTeste.cs",
+              "ToolTip": "C:\\Users\\Marcus\\Desktop\\TesteMongo\\EntidadeTeste.cs",
+              "RelativeToolTip": "EntidadeTeste.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAAkBAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T18:08:14.379Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

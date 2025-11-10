@@ -1,0 +1,85 @@
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\appsettings.json
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.staticwebassets.endpoints.json
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.exe
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.deps.json
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.runtimeconfig.json
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.pdb
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\DnsClient.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\MongoDB.Bson.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\MongoDB.Driver.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\SharpCompress.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\Snappier.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\ZstdSharp.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.csproj.AssemblyReference.cache
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.AssemblyInfoInputs.cache
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.AssemblyInfo.cs
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.csproj.CoreCompileInputs.cache
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\scopedcss\bundle\TesteMongo.styles.css
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets\msbuild.TesteMongo.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets\msbuild.TesteMongo.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets\msbuild.build.TesteMongo.props
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.TesteMongo.props
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.TesteMongo.props
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.csproj.Up2Date
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\refint\TesteMongo.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.pdb
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.genruntimeconfig.cache
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\obj\Debug\net8.0\ref\TesteMongo.dll
+C:\Users\Marcus Vinicius\Desktop\TesteMongo\bin\Debug\net8.0\MongoDB.Driver.Linq.AsyncEnumerable.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\appsettings.json
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.staticwebassets.endpoints.json
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.exe
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.deps.json
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.runtimeconfig.json
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\TesteMongo.pdb
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\DnsClient.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\MongoDB.Bson.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\MongoDB.Driver.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\MongoDB.Driver.Linq.AsyncEnumerable.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\SharpCompress.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\Snappier.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Marcus\Desktop\TesteMongo\bin\Debug\net8.0\ZstdSharp.dll
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.csproj.AssemblyReference.cache
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.AssemblyInfoInputs.cache
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.AssemblyInfo.cs
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.csproj.CoreCompileInputs.cache
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\scopedcss\bundle\TesteMongo.styles.css
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.csproj.Up2Date
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.dll
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\refint\TesteMongo.dll
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.pdb
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\TesteMongo.genruntimeconfig.cache
+C:\Users\Marcus\Desktop\TesteMongo\obj\Debug\net8.0\ref\TesteMongo.dll
